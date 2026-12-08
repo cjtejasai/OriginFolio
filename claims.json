@@ -1,0 +1,5 @@
+[
+ {"id":"c1","product":"fictional classroom robot teaching kit","scope":"printed instruction booklet","evidence":["e1"]},
+ {"id":"c2","product":"fictional classroom robot teaching kit","scope":"entire product","evidence":["e1","e2"]},
+ {"id":"c3","product":"fictional classroom robot teaching kit","scope":"cardboard packaging","evidence":["e2"]}
+]

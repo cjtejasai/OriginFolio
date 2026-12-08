@@ -1,0 +1,48 @@
+[
+  {
+    "claim": "c1",
+    "flags": [],
+    "evidence": [
+      {
+        "id": "e1",
+        "document_reference": "DEMO-ONLY-1"
+      }
+    ],
+    "status": "ready_for_human_review",
+    "notice": "No origin or regulatory determination is made."
+  },
+  {
+    "claim": "c2",
+    "flags": [
+      "scope_mismatch:e1",
+      "scope_mismatch:e2",
+      "expired:e2"
+    ],
+    "evidence": [
+      {
+        "id": "e1",
+        "document_reference": "DEMO-ONLY-1"
+      },
+      {
+        "id": "e2",
+        "document_reference": "DEMO-ONLY-2"
+      }
+    ],
+    "status": "needs_evidence",
+    "notice": "No origin or regulatory determination is made."
+  },
+  {
+    "claim": "c3",
+    "flags": [
+      "expired:e2"
+    ],
+    "evidence": [
+      {
+        "id": "e2",
+        "document_reference": "DEMO-ONLY-2"
+      }
+    ],
+    "status": "needs_evidence",
+    "notice": "No origin or regulatory determination is made."
+  }
+]
